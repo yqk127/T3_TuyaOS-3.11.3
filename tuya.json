@@ -1,0 +1,39 @@
+{
+    "SDKType": "1",
+    "bv": "40.00",
+    "chipInfoList": [
+        "wireless SoC/tuya-customization/Wi-Fi/T3"
+    ],
+    "feature": "https://images.tuyacn.com/smart/sdk/9e7a1b0e43edf11336c2a9b1839a67c16cee9193.json",
+    "offShelfReasonCN": "",
+    "offShelfReasonEN": "",
+    "sdkDescCN": "Wukong AI开发框架。",
+    "sdkDescEN": "Wukong AI dev framework.",
+    "sdkId": 321011,
+    "sdkName": "tuyaos-ai-T3-T3AI",
+    "sdkVerDescCN": "Wukong AI开发框架。",
+    "sdkVerDescEN": "Wukong AI dev framework.",
+    "sdkVersion": "3.11.3",
+    "sdkVersionFileSize": "14724522",
+    "sdkVersionMd5": "9f16f48aad6294f3617dc886d2109e72",
+    "sdkVersionOffShelf": false,
+    "tuyaosVersion": "TuyaOS-3.11.3",
+    "typeCode": "EmbeddedPackage-AI:WuKong",
+    "typeNameCN": "AI硬件开发:WuKong",
+    "typeNameEN": "AI Development:WuKong",
+    "quickStartDemoName": "",
+    "quickStartDemoAddr": "",
+    "typeDemoName": [],
+    "typeDemoAddr": [],
+    "package": {
+        "MainPackage": {
+            "Name": "tuyaos-ai_3.11.3_T3_T3AI_1.0.2.tar.gz"
+        },
+        "Packages": [],
+        "CurrentPackage": {
+            "Name": "tuyaos-ai_3.11.3_T3_T3AI_1.0.2.tar.gz"
+        }
+    },
+    "sdkVersionId": "522024",
+    "id": 321011
+}
